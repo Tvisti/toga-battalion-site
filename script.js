@@ -1,51 +1,63 @@
-const menuButton = document.getElementById('menuToggle');
-const navigation = document.getElementById('nav');
+const menuButton = document.getElementById('menuButton');
+const sideNav = document.getElementById('sideNav');
+const closeButton = document.getElementById('closeNav');
+const navShade = document.getElementById('navShade');
 
-if (menuButton && navigation) {
-  const closeMenu = () => {
-    if (!navigation.classList.contains('open')) return;
+function closeNavigation() {
+  sideNav.classList.remove('open');
+  navShade.classList.remove('visible');
+  menuButton.setAttribute('aria-expanded', 'false');
+}
 
-    navigation.classList.remove('open');
-    menuButton.setAttribute('aria-expanded', 'false');
-    menuButton.setAttribute('aria-label', 'Открыть меню');
-  };
+function openNavigation() {
+  sideNav.classList.add('open');
+  navShade.classList.add('visible');
+  menuButton.setAttribute('aria-expanded', 'true');
+}
 
-  menuButton.addEventListener('click', () => {
-    const isOpen = navigation.classList.toggle('open');
+menuButton.addEventListener('click', () => {
+  if (sideNav.classList.contains('open')) closeNavigation();
+  else openNavigation();
+});
 
-    menuButton.setAttribute('aria-expanded', String(isOpen));
-    menuButton.setAttribute('aria-label', isOpen ? 'Закрыть меню' : 'Открыть меню');
+closeButton.addEventListener('click', closeNavigation);
+navShade.addEventListener('click', closeNavigation);
+
+sideNav.querySelectorAll('a[href^="#"]').forEach(link => {
+  link.addEventListener('click', () => {
+    closeNavigation();
+    sideNav.querySelectorAll('a').forEach(item => item.classList.remove('selected'));
+    link.classList.add('selected');
   });
+});
 
-  navigation.querySelectorAll('a').forEach(link => {
-    link.addEventListener('click', closeMenu);
+document.addEventListener('keydown', event => {
+  if (event.key === 'Escape') closeNavigation();
+});
+
+const mapCanvas = document.getElementById('mapCanvas');
+const mapTabs = document.querySelectorAll('.map-tab');
+
+mapTabs.forEach(tab => {
+  tab.addEventListener('click', () => {
+    mapTabs.forEach(item => item.classList.remove('active'));
+    tab.classList.add('active');
+    mapCanvas.dataset.view = tab.dataset.layer;
   });
+});
 
-  document.addEventListener('keydown', event => {
-    if (event.key === 'Escape') closeMenu();
-  });
+const sections = document.querySelectorAll('main section[id]');
+const sectionLinks = sideNav.querySelectorAll('a[href^="#"]');
 
-  document.addEventListener('click', event => {
-    if (!navigation.contains(event.target) && !menuButton.contains(event.target)) {
-      closeMenu();
-    }
-  });
-
-  const pageSections = [...document.querySelectorAll('main section[id]')];
-  const navigationLinks = [...navigation.querySelectorAll('a[href^="#"]')];
-
-  if ('IntersectionObserver' in window) {
-    const sectionObserver = new IntersectionObserver(entries => {
-      entries.forEach(entry => {
-        if (!entry.isIntersecting) return;
-
-        navigationLinks.forEach(link => {
-          const isActive = link.getAttribute('href') === '#' + entry.target.id;
-          link.classList.toggle('active', isActive);
-        });
+if ('IntersectionObserver' in window) {
+  const observer = new IntersectionObserver(entries => {
+    entries.forEach(entry => {
+      if (!entry.isIntersecting) return;
+      sectionLinks.forEach(link => {
+        link.classList.toggle('selected', link.getAttribute('href') === '#' + entry.target.id);
       });
-    }, { rootMargin: '-25% 0px -65% 0px' });
+    });
+  }, { rootMargin: '-25% 0px -65% 0px' });
 
-    pageSections.forEach(section => sectionObserver.observe(section));
-  }
+  sections.forEach(section => observer.observe(section));
 }
