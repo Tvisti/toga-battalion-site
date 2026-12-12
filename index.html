@@ -1,139 +1,45 @@
 <!doctype html>
 <html lang="ru">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#171d17">
-  <meta name="description" content="Информационный портал 6-го батальона национальной гвардии «Тога», сторона ПАКТ, Roblox Cold War.">
-  <title>Тога — 6-й батальон | ПАКТ</title>
-  <link rel="stylesheet" href="style.css?v=map-interface-2">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#080812">
+<title>АЛБАНИЯ КРУТАЯ!!!</title>
+<style>
+*{box-sizing:border-box}
+html,body{margin:0;min-height:100%;font-family:Arial,Helvetica,sans-serif}
+body{min-height:100vh;display:grid;place-items:center;overflow:hidden;color:#fff;background:#080812;position:relative}
+body:before{content:"";position:fixed;inset:-50%;background:conic-gradient(from 0deg,#ff003c,#ffea00,#00ff85,#00d9ff,#8b38ff,#ff00b7,#ff003c);filter:blur(100px);opacity:.3;animation:spin 14s linear infinite}
+body:after{content:"";position:fixed;inset:0;background:repeating-linear-gradient(0deg,transparent 0 3px,rgba(255,255,255,.025) 4px);pointer-events:none}
+main{position:relative;width:min(1000px,92vw);padding:clamp(28px,6vw,70px) 18px;text-align:center;border:2px solid rgba(255,255,255,.25);background:rgba(5,5,18,.78);box-shadow:0 0 35px rgba(0,238,255,.25),inset 0 0 35px rgba(255,0,180,.12);backdrop-filter:blur(8px)}
+.kicker{font-size:clamp(11px,2vw,15px);letter-spacing:.45em;color:#b9c4ff;margin-bottom:25px}
+h1{font-size:clamp(42px,10vw,108px);line-height:.98;margin:0 0 18px;font-weight:1000;letter-spacing:-.055em;text-transform:uppercase}
+h1 span{display:block;background:linear-gradient(90deg,#ff315d,#ffe84a,#43ffad,#45d9ff,#c16bff,#ff315d);background-size:300% 100%;color:transparent;background-clip:text;-webkit-background-clip:text;animation:rainbow 5s linear infinite,glow 2s ease-in-out infinite alternate}
+h2{font-size:clamp(18px,4vw,34px);letter-spacing:.12em;color:#fff;text-shadow:3px 0 #ff247d,-3px 0 #00eaff;margin:20px 0 0}
+hr{border:0;height:2px;margin:35px auto;background:linear-gradient(90deg,transparent,#00eaff,#ff27a8,#ffe84a,transparent)}
+.bottom{display:grid;gap:18px}
+.bottom p{margin:0;font-size:clamp(20px,5vw,42px);font-weight:900;text-transform:uppercase;letter-spacing:.04em}
+.phosphor{color:#ffe94a;text-shadow:0 0 8px #ffae00,0 0 24px #ff4a00;animation:pulse 1.5s ease-in-out infinite alternate}
+.toga{color:#50ffb0;text-shadow:0 0 8px #00ffae,0 0 25px #00aaff}
+.tag{display:inline-block;margin-top:30px;padding:9px 16px;border:1px solid #7a78ff;color:#c8c5ff;font-size:11px;letter-spacing:.3em}
+@keyframes rainbow{to{background-position:300% 0}}
+@keyframes glow{from{filter:drop-shadow(0 0 5px #ff2c95)}to{filter:drop-shadow(0 0 22px #00eaff)}}
+@keyframes pulse{to{filter:brightness(1.5) drop-shadow(0 0 12px #ffb000)}}
+@keyframes spin{to{transform:rotate(360deg)}}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important}}
+</style>
 </head>
 <body>
-  <div class="topbar">
-    <a class="brand" href="#home"><span class="brand-symbol">Т</span><span><b>ТОГА</b><small>6-Й БАТАЛЬОН НАЦИОНАЛЬНОЙ ГВАРДИИ</small></span></a>
-    <div class="top-status"><i></i> СТОРОНА ПАКТ <span>•</span> ROBLOX COLD WAR</div>
-    <button class="menu-button" id="menuButton" aria-label="Открыть разделы" aria-expanded="false" aria-controls="sideNav"><span></span><span></span><span></span></button>
+<main>
+  <div class="kicker">★ САМЫЙ МОЩНЫЙ САЙТ ★</div>
+  <h1><span>АЛБАНИЯ КРУТАЯ</span><span>МАВЕРИК КРУТОЙ</span></h1>
+  <h2>БЕЗ ВОПРОСОВ. RGB ПОДТВЕРЖДАЕТ.</h2>
+  <hr>
+  <div class="bottom">
+    <p class="phosphor">ФОСФОР КРУТЫШКА ИИШКА</p>
+    <p class="toga">6 ОТРЯД «ТОГА» ШОТАЕТ ВСЕХ</p>
   </div>
-
-  <nav class="side-nav" id="sideNav" aria-label="Разделы батальона">
-    <div class="nav-title">КАРТА ПОДРАЗДЕЛЕНИЯ <button id="closeNav" aria-label="Закрыть меню">×</button></div>
-    <a class="selected" href="#home"><span>⌖</span> Обзор <small>01</small></a>
-    <a href="#about"><span>▤</span> О батальоне <small>02</small></a>
-    <a href="#newcomers"><span>＋</span> Новобранцам <small>03</small></a>
-    <a href="#roster"><span>▦</span> Личный состав <small>04</small></a>
-    <a href="#command"><span>♜</span> Командование <small>05</small></a>
-    <a href="#training"><span>◷</span> Тренировки <small>06</small></a>
-    <a href="#maps"><span>⌑</span> Карты и материалы <small>07</small></a>
-    <a class="discord-link" href="https://discord.gg/xESCDfX8x" target="_blank" rel="noreferrer">ОТКРЫТЬ DISCORD ↗</a>
-    <div class="nav-foot">ИНФОРМАЦИОННАЯ СИСТЕМА<br>ТОГА / ПАКТ</div>
-  </nav>
-  <div class="nav-shade" id="navShade"></div>
-
-  <main id="home">
-    <section class="map-screen">
-      <div class="map-toolbar">
-        <div class="toolbar-group">
-          <button class="map-tab active" data-layer="sectors">Секторы</button>
-          <button class="map-tab" data-layer="markers">Маркеры</button>
-          <button class="map-tab" data-layer="objectives">Цели</button>
-        </div>
-        <div class="map-coordinates">КАРТА ПОДРАЗДЕЛЕНИЯ <span>•</span> СХЕМА 06</div>
-      </div>
-      <div class="map-canvas" id="mapCanvas" data-view="sectors">
-        <div class="terrain terrain-a"></div><div class="terrain terrain-b"></div><div class="terrain terrain-c"></div>
-        <div class="contour contour-one"></div><div class="contour contour-two"></div><div class="contour contour-three"></div>
-        <div class="road road-main"></div><div class="road road-cross"></div><div class="road road-diagonal"></div>
-        <div class="town"><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span></div>
-        <div class="sector-label sector-north">СЕКТОР А</div><div class="sector-label sector-center">ЦЕНТРАЛЬНЫЙ РАЙОН</div><div class="sector-label sector-south">СЕКТОР Б</div>
-        <div class="map-marker marker-one"><i></i><span>ШТАБ</span></div><div class="map-marker marker-two"><i></i><span>ТОЧКА 01</span></div><div class="map-marker marker-three"><i></i><span>ТОЧКА 02</span></div>
-        <div class="map-legend"><b>УСЛОВНАЯ КАРТА</b><span><i class="legend-red"></i> Командный пункт</span><span><i class="legend-olive"></i> Сектор</span><span><i class="legend-white"></i> Объект</span></div>
-        <div class="map-crosshair">＋</div>
-        <div class="map-caption">СХЕМАТИЧНОЕ ОТОБРАЖЕНИЕ · ИГРОВЫЕ КАРТЫ БУДУТ ДОБАВЛЕНЫ В РАЗДЕЛЕ «КАРТЫ И МАТЕРИАЛЫ»</div>
-      </div>
-      <div class="map-bottom"><span><i class="live-dot"></i> СИСТЕМА ГОТОВА</span><span>ПАКТ / 6-Й БАТАЛЬОН «ТОГА»</span><span>ВЕРСИЯ 1.1</span></div>
-    </section>
-
-    <section class="dashboard">
-      <div class="welcome-panel">
-        <div class="eyebrow">ИНФОРМАЦИОННЫЙ ПОРТАЛ ПОДРАЗДЕЛЕНИЯ</div>
-        <h1>6-Й БАТАЛЬОН<br><em>«ТОГА»</em></h1>
-        <p>Официальная информационная площадка батальона национальной гвардии стороны ПАКТ в Roblox Cold War.</p>
-        <a class="action-link" href="#about">СВЕДЕНИЯ О БАТАЛЬОНЕ <b>→</b></a>
-      </div>
-      <div class="quick-data">
-        <div class="data-head">СВОДКА ПОДРАЗДЕЛЕНИЯ <span>06 / ПАКТ</span></div>
-        <div class="data-line"><span>ИГРА</span><b>Roblox Cold War</b></div>
-        <div class="data-line"><span>СТОРОНА</span><b class="red-text">ПАКТ</b></div>
-        <div class="data-line"><span>ПОДРАЗДЕЛЕНИЕ</span><b>Национальная гвардия</b></div>
-        <div class="data-line"><span>ПРОФИЛЬ</span><b>Общевойсковой</b></div>
-      </div>
-    </section>
-
-    <section class="content-section" id="about">
-      <div class="section-heading"><div><small>01 / ОБЩИЕ СВЕДЕНИЯ</small><h2>О БАТАЛЬОНЕ</h2></div><span>ИНФОРМАЦИЯ</span></div>
-      <div class="content-grid">
-        <div><p class="lead">«Тога» — 6-й батальон национальной гвардии стороны ПАКТ.</p><p>Батальон укрепляет занятые точки и поддерживает товарищей во время их захвата. Для выполнения игровых задач важна слаженная работа бойцов разных специальностей.</p><p>В батальоне есть радисты, снайперы, разведчики и другие специалисты. Мы открыты для бойцов всех специальностей. Также проводим разнообразные игровые мероприятия, ивенты и бои с другими фракциями и батальонами.</p></div>
-        <div class="specialty-list"><div><b>01</b><span><strong>Радисты</strong><small>Связь и координация команды</small></span></div><div><b>02</b><span><strong>Снайперы</strong><small>Игровая поддержка подразделения</small></span></div><div><b>03</b><span><strong>Разведчики</strong><small>Сбор сведений об игровой обстановке</small></span></div><div><b>04</b><span><strong>Другие специалисты</strong><small>В батальоне нужны бойцы всех направлений</small></span></div></div>
-      </div>
-    </section>
-
-    <section class="content-section dark" id="newcomers">
-      <div class="section-heading"><div><small>02 / ПОРЯДОК ВСТУПЛЕНИЯ</small><h2>НОВОБРАНЦАМ</h2></div><span>МАРШРУТ</span></div>
-      <p class="section-lead">Чтобы попасть в «Тогу», сначала необходимо вступить в армию и пройти установленное обучение.</p>
-      <div class="route">
-        <article><b>01</b><div><small>ПЕРВЫЙ ЭТАП</small><h3>Подать заявку в армию</h3><p>Подай заявку на вступление в армию и дождись её рассмотрения.</p></div></article>
-        <article><b>02</b><div><small>ВТОРОЙ ЭТАП</small><h3>Пройти училище</h3><p>После принятия в армию пройди училище и успешно заверши обучение.</p></div></article>
-        <article><b>03</b><div><small>ТРЕТИЙ ЭТАП</small><h3>Выбрать подразделение</h3><p>После успешного окончания училища выбери отряд или батальон, в который хочешь вступить. Один из вариантов — 6-й батальон «Тога».</p></div></article>
-      </div>
-      <a class="action-link" href="https://discord.gg/xESCDfX8x" target="_blank" rel="noreferrer">ПЕРЕЙТИ В DISCORD <b>↗</b></a>
-    </section>
-
-    <section class="content-section" id="roster">
-      <div class="section-heading"><div><small>03 / ЛИЧНЫЙ СОСТАВ</small><h2>СОСТАВ БАТАЛЬОНА</h2></div><span>ЛИЧНЫЕ ДЕЛА</span></div>
-      <p class="section-lead">Формат записи: звание | ник в Roblox | позывной.</p>
-      <div class="roster-list">
-        <div class="roster-row command-row"><b>Командир батальона</b><span>Шеху</span><strong>Бронепоезд</strong></div>
-        <div class="roster-row command-row"><b>Заместитель командира батальона</b><span>Gulit57</span><strong>Гулит</strong></div>
-        <div class="roster-row"><b>Ефрейтор</b><span>MatrixPumaSkill</span><strong>Йоса</strong></div>
-        <div class="roster-row"><b>Ефрейтор</b><span>ggg131389</span><strong>Юродий</strong></div>
-        <div class="roster-row"><b>Ефрейтор</b><span>asdasdgoytyu</span><strong>Боб</strong></div>
-        <div class="roster-row"><b>Ефрейтор</b><span>broys13</span><strong>Турист</strong></div>
-        <div class="roster-row"><b>Ефрейтор</b><span>df125678</span><strong>Стокгольм</strong></div>
-        <div class="roster-row"><b>Курсант</b><span>Deimos_Cute2</span><strong>Деймoc</strong></div>
-        <div class="roster-row"><b>Младший сержант</b><span>LisMaksi</span><strong>Klifo</strong></div>
-        <div class="roster-row"><b>Младший сержант</b><span>Gaskotz</span><strong>Canzolot</strong></div>
-        <div class="roster-row"><b>Младший сержант</b><span>Tommie_mine</span><strong>Бо</strong></div>
-        <div class="roster-row"><b>Младший сержант</b><span>slavick_222222</span><strong>Туман</strong></div>
-        <div class="roster-row"><b>Рядовой</b><span>RudAleks</span><strong>РудАлекс</strong></div>
-        <div class="roster-row"><b>Рядовой</b><span>serg123475</span><strong>Кобра</strong></div>
-        <div class="roster-row"><b>Старший сержант</b><span>woron0997russ</span><strong>Спецназовец</strong></div>
-        <div class="roster-row"><b>Сержант</b><span>ilia_22888</span><strong>АЭС</strong></div>
-        <div class="roster-row"><b>Старший лейтенант</b><span>Flegin13</span><strong>Флегин</strong></div>
-        <div class="roster-row"><b>Старшина</b><span>dibalo229</span><strong>Мнимый</strong></div>
-        <div class="roster-row"><b>Старший сержант</b><span>Lopit_90</span><strong>Lipo</strong></div>
-        <div class="roster-row"><b>Старшина</b><span>Polyrak1</span><strong>Подушка</strong></div>
-      </div>
-      <p class="small-note">Список составлен по предоставленным скриншотам. Перед публикацией проверьте написание ников и позывных.</p>
-    </section>
-
-    <section class="content-section dark" id="command">
-      <div class="section-heading"><div><small>04 / РУКОВОДСТВО</small><h2>КОМАНДОВАНИЕ</h2></div><span>ШТАБ</span></div>
-      <div class="command-list"><div><small>КОМАНДИР БАТАЛЬОНА</small><b>МехМет Шеху</b><span>Позывной: Бронепоезд</span></div><div><small>ЗАМЕСТИТЕЛЬ КОМАНДИРА БАТАЛЬОНА</small><b>Gulit57</b><span>Позывной: Гулит</span></div></div>
-    </section>
-
-    <section class="content-section" id="training">
-      <div class="section-heading"><div><small>05 / ПОДГОТОВКА</small><h2>ТРЕНИРОВКИ</h2></div><span>ЖУРНАЛ</span></div>
-      <div class="empty-panel"><b>АРХИВ ОЖИДАЕТ ЗАПИСЕЙ</b><p>Здесь будут публиковаться даты, темы и итоги проведённых тренировок и мероприятий.</p></div>
-    </section>
-
-    <section class="content-section dark" id="maps">
-      <div class="section-heading"><div><small>06 / ИГРОВЫЕ МАТЕРИАЛЫ</small><h2>КАРТЫ И МАТЕРИАЛЫ</h2></div><span>КАРТОТЕКА</span></div>
-      <p class="section-lead">Раздел для игровых карт и справочных материалов батальона.</p>
-      <div class="map-files"><div><b>01</b><span><strong>Игровые карты</strong><small>Изображения карт будут добавлены после подготовки файлов.</small></span><em>В РАБОТЕ</em></div><div><b>02</b><span><strong>Тактические материалы</strong><small>Памятки и инструкции для игровых мероприятий.</small></span><em>В РАБОТЕ</em></div><div><b>03</b><span><strong>Внутренние документы</strong><small>Правила и организационная информация батальона.</small></span><em>В РАБОТЕ</em></div></div>
-    </section>
-  </main>
-
-  <footer><span class="footer-mark">Т</span><div><b>6-Й БАТАЛЬОН «ТОГА»</b><small>СТОРОНА ПАКТ · ROBLOX COLD WAR</small></div><a href="https://discord.gg/xESCDfX8x" target="_blank" rel="noreferrer">DISCORD ↗</a><a href="#home">НАВЕРХ ↑</a></footer>
-  <script src="script.js"></script>
+  <div class="tag">RGB MODE: ACTIVATED</div>
+</main>
 </body>
 </html>
