@@ -27,3 +27,15 @@
  .header nav a{padding:13px 9px}
  .menu-toggle{display:flex;margin-left:auto;margin-right:0}
 }
+
+.newcomer-lead{max-width:720px;color:#c4cbbb;font-size:17px;line-height:1.65;margin:-8px 0 28px}
+.newcomer-steps{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.newcomer-step{display:flex;gap:17px;padding:22px;background:#242d24;border:1px solid var(--line);min-height:145px}
+.newcomer-step>span{font:600 25px var(--display);color:#c64b3e}
+.newcomer-step h3{font:500 20px var(--display);color:#f0f1e9;margin:0 0 8px}
+.newcomer-step p{font-size:13px;line-height:1.55;color:#aeb7a5;margin:0}
+.newcomer-step a{display:inline-block;color:#e47b6e;font-size:12px;font-weight:700;margin-top:10px}
+.newcomer-note{margin-top:18px;padding:18px 20px;background:#2b3428;border-left:3px solid var(--red)}
+.newcomer-note b{font:600 12px var(--display);letter-spacing:1.5px;color:#e47b6e}
+.newcomer-note p{font-size:13px;line-height:1.6;color:#c0c8b8;margin:7px 0 0}
+@media(max-width:700px){.newcomer-steps{grid-template-columns:1fr}.newcomer-step{min-height:0;padding:18px}.newcomer-lead{font-size:15px}}
